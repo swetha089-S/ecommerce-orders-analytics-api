@@ -74,6 +74,9 @@ router.patch("/change-status/:orderId", (req, res) => {
 
   writeDB(db);
   res.json(order);
+
+  writeDB(db);
+  res.json(order);
 });
 
 module.exports = router;
